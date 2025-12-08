@@ -1,0 +1,35 @@
+@media print {
+  body {
+    background: white !important;
+    margin: 0;
+    padding: 0;
+  }
+  
+  .noise-texture::before {
+    display: none !important;
+  }
+  
+  @page {
+    margin: 0;
+    size: A4 portrait;
+  }
+  
+  /* Hide all interactive elements */
+  button,
+  .print\:hidden {
+    display: none !important;
+  }
+  
+  /* Ensure canvas fills the page */
+  .max-w-\[800px\] {
+    max-width: 100% !important;
+    margin: 0 !important;
+    box-shadow: none !important;
+  }
+  
+  /* Optimize text for print */
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+}
